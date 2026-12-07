@@ -164,3 +164,59 @@ a.listlink:visited {color:#CD3804;}
 .aboutheader {
 	margin-top: 20px;
 }
+
+/* ===== Mobile styles ===== */
+@media (max-width: 767px) {
+	body {
+		box-sizing: border-box;
+	}
+
+	#querydiv,
+	.secondaryanswerdiv {
+		display: block;
+		min-width: 0;
+		max-width: 100%;
+		overflow-x: auto;
+	}
+
+	#youranswerbuttons {
+		float: none;
+		display: block;
+		margin-top: 5px;
+	}
+
+	#splittercontainer {
+		display: flex;
+		flex-direction: column;
+		height: auto;
+	}
+
+	#codediv {
+		order: 1;
+		float: none;
+		width: 100% !important;
+		height: 400px;
+	}
+
+	#splittercontainer > .splitbarV {
+		order: 2;
+		float: none;
+		width: 100% !important;
+		height: 6px;
+		border-left: none;
+		border-right: none;
+		border-top: solid 1px #FF9062;
+		border-bottom: solid 1px #FF9062;
+		background-image: none;
+		cursor: default !important;
+		pointer-events: none;
+	}
+
+	#expres {
+		order: 3;
+		float: none;
+		width: 100% !important;
+		height: auto;
+		max-height: 500px;
+	}
+}
